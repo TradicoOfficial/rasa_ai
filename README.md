@@ -1,2 +1,3 @@
-# rasa_ai
-RASAA Multilingual AI Assistant
+# RASAA AI
+
+<إنا نسخه MVP واجهه کاربری سمت کلاینت است>
